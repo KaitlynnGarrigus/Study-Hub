@@ -168,7 +168,7 @@ function tgo(){if(T.r){clearInterval(T.r);T.r=null;$('#tg').textContent='Start'}
 function trs(){if(T.r)tgo();T={m:'Focus',s:1500,r:null};tshow()}
 
 /* ---------- account and sync ---------- */
-const CFG={url:'',key:''}; // paste your Supabase Project URL and anon key between the quotes
+const CFG={url:'https://xwyhyozybjuzxfoymwxi.supabase.co',key: 'sb_publishable_KiLafkFMR7Dp_v2mUgpwbQ_B6TP3UNc'}; // paste your Supabase Project URL and anon key between the quotes
 const sb=CFG.url&&window.supabase?supabase.createClient(CFG.url,CFG.key):null;
 let U=null,pt=null,dirty=false;
 const KEY=()=>'hub'+(U?U.id:'');
